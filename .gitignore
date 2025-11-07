@@ -43,6 +43,10 @@ venv/
 env/
 ENV/
 
+# lambda build artifacts
+etl/lambda/layer/
+etl/lambda/*.zip
+
 # vercel
 .vercel
 

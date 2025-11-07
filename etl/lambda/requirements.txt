@@ -1,0 +1,11 @@
+# AWS Lambda Dependencies
+# These will be packaged with your Lambda function or in a Layer
+
+nba_api>=1.4.1
+pandas>=2.0.0
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+tenacity>=8.2.0
+python-dateutil>=2.8.0
+
+
